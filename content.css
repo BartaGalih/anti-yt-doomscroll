@@ -1,0 +1,18 @@
+/* Hide the up/down arrow buttons on the Shorts player */
+#navigation-button-up,
+#navigation-button-down,
+ytd-shorts .navigation-container {
+  display: none !important;
+}
+/* Shorts shelf on home / subscriptions / search */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Optional: Shorts link in the sidebar */
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-mini-guide-entry-renderer[aria-label="Shorts"] {
+  display: none !important;
+}

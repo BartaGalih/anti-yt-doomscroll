@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Shorts No Scroll",
+  "version": "1.0.0",
+  "description": "Stops YouTube Shorts from scrolling to the next video via mouse wheel, keyboard, touch, or on-screen arrows.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*", "*://m.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
